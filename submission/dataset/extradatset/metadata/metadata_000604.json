@@ -1,0 +1,29 @@
+{
+  "pair_id": "000604",
+  "search_image": "search/search_000604.png",
+  "reference_image": "reference/reference_000604.png",
+  "search_size_px": [
+    1000,
+    1000
+  ],
+  "reference_size_px": [
+    1000,
+    1000
+  ],
+  "search_magnification": 10,
+  "reference_magnification": 100,
+  "magnification_ratio": 10,
+  "ground_truth_box": [
+    364,
+    866,
+    100,
+    100
+  ],
+  "target_panel": 13,
+  "search_pitch_px": 26,
+  "reference_pitch_px": 2.6,
+  "crisp_render": true,
+  "upscaling": false,
+  "downsampling": false,
+  "heavy_blur": false
+}

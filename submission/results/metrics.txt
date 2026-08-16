@@ -1,0 +1,21 @@
+DRIFT-SENSE EVALUATION RESULTS
+==================================================
+
+Evaluated pairs: 149
+
+Mean error: 378.31 px
+Median error: 384.16 px
+Maximum error: 793.23 px
+
+Pass rate <= 1 px: 0.00%
+Pass rate <= 2 px: 0.00%
+Pass rate <= 4 px: 0.00%
+Pass rate <= 5 px: 0.00%
+Pass rate <= 10 px: 0.67%
+
+Mean runtime: 0.2226 sec
+Maximum runtime: 0.3535 sec
+
+Hardware:
+GPU: Tesla T4
+Device: CUDA

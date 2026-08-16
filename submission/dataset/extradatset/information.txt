@@ -1,0 +1,3 @@
+The image that I have created here are inaccurate so this has lead my ML to a bad prediction state , here I include this as a part of my work 
+
+*uploaded model is a newly trained model with a very less dataset 
